@@ -1,0 +1,612 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "opencart-login-functionality;validate-login-functionality-with-multiple-credential-combinations",
+        "keyword": "Scenario Outline",
+        "line": 17,
+        "name": "Validate Login functionality with multiple credential combinations",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 648525700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "I navigate to the Opencart homepage",
+            "match": {
+              "location": "src\\step-definitions\\HomePage_Steps.ts:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3821215000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "I click on the My Account link and select Login",
+            "match": {
+              "location": "src\\step-definitions\\HomePage_Steps.ts:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1328614400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "I type email address as \"iyer@gmail.com\"",
+            "match": {
+              "location": "src\\step-definitions\\LoginPage_Steps.ts:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 283788300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I type password as \"test@123\"",
+            "match": {
+              "location": "src\\step-definitions\\LoginPage_Steps.ts:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 46534400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "I click on the Login button",
+            "match": {
+              "location": "src\\step-definitions\\LoginPage_Steps.ts:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1061098200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "I should see \"success\"",
+            "match": {
+              "location": "src\\step-definitions\\LoginPage_Steps.ts:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 44976500
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 238557799
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 1
+          },
+          {
+            "name": "@Login",
+            "line": 1
+          },
+          {
+            "name": "@Login",
+            "line": 7
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "opencart-login-functionality;validate-login-functionality-with-multiple-credential-combinations",
+        "keyword": "Scenario Outline",
+        "line": 18,
+        "name": "Validate Login functionality with multiple credential combinations",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 654552799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "I navigate to the Opencart homepage",
+            "match": {
+              "location": "src\\step-definitions\\HomePage_Steps.ts:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1788507399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "I click on the My Account link and select Login",
+            "match": {
+              "location": "src\\step-definitions\\HomePage_Steps.ts:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 842639400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "I type email address as \"abc@gmail.com\"",
+            "match": {
+              "location": "src\\step-definitions\\LoginPage_Steps.ts:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 46699700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I type password as \"abcabc\"",
+            "match": {
+              "location": "src\\step-definitions\\LoginPage_Steps.ts:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 27863599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "I click on the Login button",
+            "match": {
+              "location": "src\\step-definitions\\LoginPage_Steps.ts:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 930285100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "I should see \"failure\"",
+            "match": {
+              "location": "src\\step-definitions\\LoginPage_Steps.ts:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 55843500
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 247100399
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 1
+          },
+          {
+            "name": "@Login",
+            "line": 1
+          },
+          {
+            "name": "@Login",
+            "line": 7
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "opencart-login-functionality;validate-login-functionality-with-multiple-credential-combinations",
+        "keyword": "Scenario Outline",
+        "line": 19,
+        "name": "Validate Login functionality with multiple credential combinations",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 535181499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "I navigate to the Opencart homepage",
+            "match": {
+              "location": "src\\step-definitions\\HomePage_Steps.ts:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1977395500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "I click on the My Account link and select Login",
+            "match": {
+              "location": "src\\step-definitions\\HomePage_Steps.ts:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 894789200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "I type email address as \"iyer@gmail.com\"",
+            "match": {
+              "location": "src\\step-definitions\\LoginPage_Steps.ts:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 49870200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I type password as \"123456\"",
+            "match": {
+              "location": "src\\step-definitions\\LoginPage_Steps.ts:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 26409499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "I click on the Login button",
+            "match": {
+              "location": "src\\step-definitions\\LoginPage_Steps.ts:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 779904599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "I should see \"failure\"",
+            "match": {
+              "location": "src\\step-definitions\\LoginPage_Steps.ts:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 58139299
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 235474300
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 1
+          },
+          {
+            "name": "@Login",
+            "line": 1
+          },
+          {
+            "name": "@Login",
+            "line": 7
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "opencart-login-functionality;validate-login-functionality-with-multiple-credential-combinations",
+        "keyword": "Scenario Outline",
+        "line": 20,
+        "name": "Validate Login functionality with multiple credential combinations",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 502465700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "I navigate to the Opencart homepage",
+            "match": {
+              "location": "src\\step-definitions\\HomePage_Steps.ts:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1741508600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "I click on the My Account link and select Login",
+            "match": {
+              "location": "src\\step-definitions\\HomePage_Steps.ts:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1211342300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "I type email address as \"abc@gmail.com\"",
+            "match": {
+              "location": "src\\step-definitions\\LoginPage_Steps.ts:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 93171299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I type password as \"test@123\"",
+            "match": {
+              "location": "src\\step-definitions\\LoginPage_Steps.ts:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 36103500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "I click on the Login button",
+            "match": {
+              "location": "src\\step-definitions\\LoginPage_Steps.ts:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 591926199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "I should see \"failure\"",
+            "match": {
+              "location": "src\\step-definitions\\LoginPage_Steps.ts:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 53618699
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 224585499
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 1
+          },
+          {
+            "name": "@Login",
+            "line": 1
+          },
+          {
+            "name": "@Login",
+            "line": 7
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "opencart-login-functionality;validate-login-functionality-with-multiple-credential-combinations",
+        "keyword": "Scenario Outline",
+        "line": 21,
+        "name": "Validate Login functionality with multiple credential combinations",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 538154999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "I navigate to the Opencart homepage",
+            "match": {
+              "location": "src\\step-definitions\\HomePage_Steps.ts:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1711615300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "I click on the My Account link and select Login",
+            "match": {
+              "location": "src\\step-definitions\\HomePage_Steps.ts:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 953672099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "I type email address as \"\"",
+            "match": {
+              "location": "src\\step-definitions\\LoginPage_Steps.ts:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 58119399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I type password as \"\"",
+            "match": {
+              "location": "src\\step-definitions\\LoginPage_Steps.ts:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 27228899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "I click on the Login button",
+            "match": {
+              "location": "src\\step-definitions\\LoginPage_Steps.ts:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 875324100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "I should see \"failure\"",
+            "match": {
+              "location": "src\\step-definitions\\LoginPage_Steps.ts:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 52151799
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 239664199
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 1
+          },
+          {
+            "name": "@Login",
+            "line": 1
+          },
+          {
+            "name": "@Login",
+            "line": 7
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "opencart-login-functionality",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "Opencart Login functionality",
+    "tags": [
+      {
+        "name": "@regression",
+        "line": 1
+      },
+      {
+        "name": "@Login",
+        "line": 1
+      }
+    ],
+    "uri": "src\\features\\Login.feature"
+  }
+]
